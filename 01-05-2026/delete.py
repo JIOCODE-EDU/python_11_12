@@ -7,6 +7,14 @@ list_1 = [10 , 20 , 30 , 40]
 
 print("Before delete: " , list_1)
 
+
+
+
+
+
+
+
+
 del list_1[3]
 
 print("After deleting index:" ,  list_1)
